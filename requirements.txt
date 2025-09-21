@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.2
+python-dotenv
+nltk
+crewai
+crewai-tools
+feedparser
+boto3
